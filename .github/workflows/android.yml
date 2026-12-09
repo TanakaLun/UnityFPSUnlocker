@@ -8,7 +8,7 @@ on:
         type: choice
         description: '选择编译类型'
         required: true
-        default: 'both'
+        default: 'debug'
         options:
           - 'both'
           - 'debug'
